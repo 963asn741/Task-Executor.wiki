@@ -1,0 +1,2 @@
+# Welcome to the Task-Executor wiki!
+Task Executor is a personal project focused on implementing an executor service that using multi threading to execute tasks asynchronously along with a callback to notify the service about task completion.
